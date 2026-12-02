@@ -14,7 +14,7 @@ hardware), download the APK from the Releases page and install it manually.
 ## Features
 
 - Dynamic colors that match your wallpaper
-- Wallpapers from several sources (your own images and videos, built-in, aerial, or Reddit), with auto-rotation, blur and brightness control
+- Wallpapers from several sources (your own images and videos, built-in, or aerial), with auto-rotation, blur and brightness control
 - Home screen widgets: clock and date, weather, now playing, and network/Bluetooth status
 - Home rows you can show, hide and reorder: Continue Watching, Recommendations, Live TV, favorites, all apps, and HDMI inputs
 - Set your own artwork per app, choose icon shapes, or use icon packs
